@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/52790020/build-errors-after-android-studio-3-2-1-upgrade
