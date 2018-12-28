@@ -8,3 +8,4 @@ Destination  D:\andro_libgdx as new create.
 android sdk  C:\Users\n\AppData\Local\Android\Sdk
 
 done. !! 
+--
