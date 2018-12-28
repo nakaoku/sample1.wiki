@@ -1,4 +1,5 @@
 https://github.com/dozingcat/Vector-Pinball
+Box2D physics engine is used in this app.
 
 https://qiita.com/yamacraft/items/54ffee2c0aa2d1f41b75
 
