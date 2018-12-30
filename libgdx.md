@@ -9,3 +9,11 @@ android sdk  C:\Users\n\AppData\Local\Android\Sdk
 
 done. !! 
 --
+create new pj myapp at studio. 
+put jar at libs-dir.
+
+<myapp>\app\libs\
+   gdx.jar
+   gdx-box2d.jar
+
+
