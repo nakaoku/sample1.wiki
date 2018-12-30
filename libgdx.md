@@ -18,6 +18,7 @@ put jar at libs-dir.
 
 edit <pj>\app\build.gradle
 add 2entry in dependencies{}
+
     implementation files('libs/gdx-box2d.jar')
     implementation files('libs/gdx.jar')
 
