@@ -1,6 +1,7 @@
 https://github.com/thomasren212/Axis-Allies-Calculator
+
 app\build.gradle edit.
-android{　
+android{　 
 compileSdkVersion 26
 ///
 defaultConfig{
@@ -8,6 +9,14 @@ defaultConfig{
 targetSdkVersion 23 -> 26
 }
 }
+create res/layout/canvas.xml
+<RelativeLayout 
+<Button android:id="@+id/start">
+<Button android:id="@+id/pause">
+<Button android:id="@+id/restart">
+>
+
+
 
 https://github.com/aptem336/Fishes
 easy.
