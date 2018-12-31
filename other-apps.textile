@@ -11,9 +11,9 @@ targetSdkVersion 23 -> 26
 }
 create res/layout/canvas.xml
 <RelativeLayout 
-<Button android:id="@+id/start">
-<Button android:id="@+id/pause">
-<Button android:id="@+id/restart">
+<Button android:id="@+id/start" >
+<Button android:id="@+id/pause" >
+<Button android:id="@+id/restart" >
 >
 
 
