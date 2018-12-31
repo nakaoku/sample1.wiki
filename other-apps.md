@@ -1,5 +1,7 @@
 https://github.com/thomasren212/Axis-Allies-Calculator
+
 app\build.gradle edit
+
 android{
    ///
    defaultConfig{
