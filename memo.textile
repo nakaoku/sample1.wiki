@@ -1,3 +1,27 @@
+main_activity.xml
+ view onclick();
+
 MainActivity.java extends AppCompatActivity
- has 
+ has view{canvas,gl}
+ new {}
  on{create,keydown,}
+
+nnManObjNG.java implements ContactListener
+ has Array_obj
+ new
+ on
+ {post,pre}solve,{begin,end}contact
+
+nnAppCore.java extends SurfaceView implements SurfaceHolder.Callback,Runnable
+ has SurfaceHolder ;
+ getHolder().holder.addCallback(this);holder.setFixedSize(w,h);
+ @Override run(),onTouchEvent(),onResume(),onPause(),clearPause(),setPause()
+ surfaceChanged,surfaceDestroyed,surfaceCreated
+view
+nnManViewNG 
+
+nnManViewGL.java extends GLSurfaceView implements GLSurfaceView.Renderer
+ @Override onDrawFrame,onSurfaceChanged,onSurfaceCreated
+ 
+nnManViewCanvas.java extends SurfaceView 
+doDraw
