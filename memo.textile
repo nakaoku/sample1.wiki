@@ -18,7 +18,9 @@ nnAppCore.java extends SurfaceView implements SurfaceHolder.Callback,Runnable
  @Override run(),onTouchEvent(),onResume(),onPause(),clearPause(),setPause()
  surfaceChanged,surfaceDestroyed,surfaceCreated
 view
+
 nnManViewNG 
+ viewCanvas or viewGL is selectable. cant use at same time.
 
 nnManViewGL.java extends GLSurfaceView implements GLSurfaceView.Renderer
  @Override onDrawFrame,onSurfaceChanged,onSurfaceCreated
